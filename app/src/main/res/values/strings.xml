@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Kahve Dünyası</string>
+    <string name="edit_profile">Profili Düzenle</string>
+    <string name="change_password">Şifre Değiştir</string>
+    <string name="order_confirmed">Sipariş Onaylandı!</string>
+    <!-- Add standard strings here -->
+    <string name="login">Giriş Yap</string>
+    <string name="register">Kayıt Ol</string>
+    <string name="home">Ana Sayfa</string>
+    <string name="search">Arama</string>
+    <string name="cart">Sepet</string>
+    <string name="orders">Siparişlerim</string>
+    <string name="profile">Profil</string>
+    
+    <string name="username">Kullanıcı Adı</string>
+    <string name="email">E-posta</string>
+    <string name="save">Kaydet</string>
+    <string name="cancel">İptal</string>
+    
+    <string name="current_password">Mevcut Şifre</string>
+    <string name="new_password">Yeni Şifre</string>
+    
+    <string name="logout">Çıkış Yap</string>
+</resources>

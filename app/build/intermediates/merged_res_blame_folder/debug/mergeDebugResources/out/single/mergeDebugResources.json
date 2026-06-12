@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_activity_auth.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/activity_auth.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/drawable_ic_nav_profile.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/drawable/ic_nav_profile.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_fragment_home.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/drawable_ic_latte.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/drawable/ic_latte.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_item_product.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/item_product.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/drawable_quantity_bg_shape.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/drawable/quantity_bg_shape.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_activity_splash.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/drawable_ic_nav_home.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/drawable/ic_nav_home.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/drawable_ic_nav_search.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/drawable/ic_nav_search.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/drawable_ic_espresso.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/drawable/ic_espresso.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/drawable_ic_nav_cart.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/drawable/ic_nav_cart.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_fragment_orders.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/fragment_orders.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_fragment_profile.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_dialog_change_password.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/dialog_change_password.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/drawable_ic_launcher.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/drawable_coffee_chip_default.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/drawable/coffee_chip_default.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_item_order.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/item_order.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_fragment_search.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_item_cart_product.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/item_cart_product.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/drawable_ic_nav_orders.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/drawable/ic_nav_orders.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/drawable_ic_cappuccino.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/drawable/ic_cappuccino.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_item_cart.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/item_cart.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_fragment_cart.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/fragment_cart.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_activity_product_detail.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/activity_product_detail.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/drawable_ic_turkish_coffee.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/drawable/ic_turkish_coffee.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/drawable_coffee_chip_selected.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/drawable/coffee_chip_selected.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/drawable_ic_launcher_round.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/drawable/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_dialog_edit_profile.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/dialog_edit_profile.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.kahvedunyasi.app-debug-32:/layout_item_category.xml.flat",
+        "source": "com.example.kahvedunyasi.app-main-34:/layout/item_category.xml"
+    }
+]

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep Coffee / Espresso -->
+    <color name="primaryColor">#36251E</color>
+    <color name="primaryLightColor">#604940</color>
+    <color name="primaryDarkColor">#1A100B</color>
+    
+    <!-- Warm Caramel / Gold for accents -->
+    <color name="secondaryColor">#CF9258</color>
+    <color name="secondaryLightColor">#FFC386</color>
+    <color name="secondaryDarkColor">#9B642E</color>
+    
+    <!-- Text Colors -->
+    <color name="primaryTextColor">#2A2421</color>
+    <color name="secondaryTextColor">#7A706B</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    
+    <!-- Background / Surfaces -->
+    <color name="backgroundColor">#FDFBF9</color>
+    <color name="surfaceColor">#FFFFFF</color>
+    <color name="cardBackgroundColor">#FFFFFF</color>
+    
+    <color name="bottom_nav_colors">#36251E</color>
+    <color name="coffee_text_primary">#36251E</color>
+    <color name="gray">#A9A29D</color>
+    <color name="divider_color">#EAE1DA</color>
+    
+    <color name="star_color">#F2B04B</color>
+</resources>
